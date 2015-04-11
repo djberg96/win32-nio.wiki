@@ -1,0 +1,3 @@
+## What is win32-nio ?
+
+The win32-nio library provides a Ruby interface to native Windows functions for the IO.read and IO.readlines methods. While the interface is similar to the core MRI methods, the underlying implementation is quite different. In addition, the win32-nio methods accept blocks that act as callbacks, as well as Win32::Event objects that become signaled, upon completion of the method.
